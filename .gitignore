@@ -1,1 +1,105 @@
+# CMake
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+Makefile
+install_manifest.txt
+_deps/
+
+# Compiled files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.class
+
+# Debug symbols
+*.pdb
+*.ilk
+*.idb
+*.pch
+*.gch
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+
+# IDEs and editors
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.*
+*.suo
+*.user
+*.userosscache
+*.sdf
+*.opensdf
+ipch/
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+
+# Package managers
+.vcpkg-root
+vcpkg_installed/
+conan.lock
+.conan/
+conanbuildinfo.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+.cache/
+.cache-*/
+
+# Coverage and profiling
+coverage/
+coverage.*
+*.gcov
+lcov.info
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# testing folders
 testing-folder*
