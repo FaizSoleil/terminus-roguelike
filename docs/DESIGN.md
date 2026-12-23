@@ -26,6 +26,8 @@ for i in range(10):
 // read player final stats
 display_ending(player_stats)
 ```
+[Figma Link](https://www.figma.com/board/eiW898GTgJVxjhlh1mn8SE/c?node-id=0-1&t=PdmC5fsoH6hqZ6n0-1)
+
 ## Code Design
 ### Classes and Objects
 **Player**
@@ -41,3 +43,11 @@ display_ending(player_stats)
 
 Player object will be initialized at the start of the game. Players can enter a name for the protagonist and then choose
 from a choice of skill spread.
+
+**Encounter**
+|| Attribute  | Data Type | Descriptions ||
+|| ---------- | --------- | ------------ ||
+|| Name       | string    | ~ ||
+|| Difficulty | int       | ~ ||
+|| Narration  | array of string | hold the narration of the encounter ||
+|| 
