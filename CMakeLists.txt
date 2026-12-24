@@ -8,5 +8,7 @@ target_sources(terminus
   PRIVATE
     src/main.cpp
     src/screen/screen_drawer.cpp
+    src/game/encounter.cpp
+    src/game/player.cpp
 )
 
