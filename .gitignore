@@ -103,3 +103,4 @@ lcov.info
 
 # testing folders
 testing-folder*
+/__cmake_systeminformation
